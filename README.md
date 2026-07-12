@@ -1,4 +1,4 @@
-Expense Tracker Pro
+Expense Pilot
 
 Expense Tracker Pro is a C# console application designed to help users efficiently manage their personal finances. The application allows users to add, edit, delete, search, and categorize expenses while generating detailed financial reports. All data is stored locally in JSON format, ensuring persistence without requiring a database.
 
